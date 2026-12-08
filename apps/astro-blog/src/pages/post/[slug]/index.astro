@@ -606,6 +606,9 @@ const schemaData = {
     flex-wrap: wrap;
     gap: 0.55rem;
     align-items: center;
+    /* Reserve the avatar height so the loading/fallback text and the
+       fetched avatar row occupy the same height (CLS). */
+    min-height: 1.6rem;
     color: #666;
     font-size: 0.78rem;
   }
