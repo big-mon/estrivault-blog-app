@@ -79,7 +79,6 @@ export const rehypeImageTransform: Plugin<[ImageTransformOptions?], Root, Root> 
   const normalizedCloudinaryCloudName = cloudinaryCloudName.trim();
 
   return (tree: Root) => {
-    let imageOrdinal = 0;
     const paragraphFigures = new WeakMap<Element, Element>();
     const childFigures = new WeakMap<Element, Element>();
 
@@ -102,9 +101,6 @@ export const rehypeImageTransform: Plugin<[ImageTransformOptions?], Root, Root> 
         return undefined;
       }
 
-      const isFirstImage = imageOrdinal === 0;
-      imageOrdinal += 1;
-
       const publicId = getBodyImagePublicId(src);
       const buildOptions: BuildUrlOptions = { w: 1200, mode, quality: 'auto' };
 
@@ -120,11 +116,10 @@ export const rehypeImageTransform: Plugin<[ImageTransformOptions?], Root, Root> 
       node.properties.src = resolvedSrc;
       node.properties.srcset = buildSrcSet(normalizedCloudinaryCloudName, publicId, buildOptions);
       node.properties.decoding = 'async';
-      if (isFirstImage) {
-        delete node.properties.loading;
-      } else {
-        node.properties.loading = 'lazy';
-      }
+      // 本文画像は全て lazy に統一する（DAMONGE の render-image フックと
+      // 同じ方式）。記事レイアウトでは目次が本文より前に来るため、最初の
+      // 本文画像も画面の初期表示範囲には入らない。
+      node.properties.loading = 'lazy';
 
       if (!node.properties.sizes) {
         node.properties.sizes = '(max-width: 640px) 100vw, (max-width: 768px) 90vw, 800px';

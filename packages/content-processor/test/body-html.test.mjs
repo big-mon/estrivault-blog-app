@@ -23,16 +23,16 @@ test('image title is removed only when the image becomes a figure', async () => 
   assert.equal(only.html.includes('title='), false);
 });
 
-test('the first transformed image drops a raw loading attribute', async () => {
+test('every transformed image is lazy, including the first one', async () => {
   const result = await processMarkdown(
-    '---\ntitle: T\n---\n\n<img src="./first.png" alt="a" loading="lazy">\n\n![second](./second.png)\n',
+    '---\ntitle: T\n---\n\n<img src="./first.png" alt="a">\n\n![second](./second.png)\n',
     options,
     't',
   );
   const images = [...result.html.matchAll(/<img\b[^>]*>/g)].map((match) => match[0]);
 
   assert.equal(images.length, 2);
-  assert.equal(images[0].includes('loading='), false);
+  assert.match(images[0], /\bloading="lazy"/);
   assert.match(images[1], /\bloading="lazy"/);
 });
 
