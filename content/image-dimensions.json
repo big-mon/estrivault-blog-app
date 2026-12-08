@@ -1,0 +1,1061 @@
+{
+  "version": 1,
+  "entries": {
+    "game/bdo/nova/breakOrbit": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/breakOrbitAccel": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/brutalRing": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/combustLife": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/comet": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/enGarde": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/fleche": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/flecheAccel": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/frozenRing": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/frozenRingAccel": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/lunge": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/quoratumsEarth": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/remise": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/remiseAccel": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/riposte": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/slicingRing": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/starfall": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/starscall": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/starscallAccel": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/starsring": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/swoopingRing": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/swoopingRingAccel": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/twistedOrbit": {
+      "width": 44,
+      "height": 44
+    },
+    "game/bdo/nova/twistedOrbitAccel": {
+      "width": 44,
+      "height": 44
+    },
+    "Hero/bcmKagAndRailPanel": {
+      "height": 800,
+      "width": 1200
+    },
+    "Hero/hwzGeissele30mmScopeMount": {
+      "height": 800,
+      "width": 1200
+    },
+    "Hero/leupoldMark2IMSScopeMount": {
+      "height": 800,
+      "width": 1200
+    },
+    "Hero/spxqvck1pqgatbajc4pp": {
+      "height": 675,
+      "width": 1200
+    },
+    "Hero/volk-tactical-gear-vbs-plate-bag": {
+      "height": 800,
+      "width": 1200
+    },
+    "illust/awfq7qxwkzrsceayxkrr": {
+      "width": 1200,
+      "height": 995
+    },
+    "illust/damqkdhm2oayj6ddxus9": {
+      "width": 1200,
+      "height": 640
+    },
+    "illust/ez0o7if76aide3u0ykfi": {
+      "width": 1024,
+      "height": 512
+    },
+    "illust/mbw-merge-sample": {
+      "height": 218,
+      "width": 1200
+    },
+    "illust/qqe0zwlclh9ewlbfaai6": {
+      "width": 1200,
+      "height": 720
+    },
+    "illust/r9o8w7svb6vjvk9gfjjh": {
+      "width": 1200,
+      "height": 720
+    },
+    "illust/txrqh07ktauwffljs0t5": {
+      "width": 1200,
+      "height": 720
+    },
+    "illust/wanpozagesqq0tehpcpt": {
+      "width": 1200,
+      "height": 995
+    },
+    "illust/wwcpe2opj6rgpmfb2j6x": {
+      "width": 1200,
+      "height": 720
+    },
+    "Other/gun-range-gun": {
+      "height": 967,
+      "width": 1200
+    },
+    "Other/pexels-sora-shimazaki-5668858": {
+      "height": 675,
+      "width": 1200
+    },
+    "Other/pexels-tima-miroshnichenko-5439368": {
+      "height": 675,
+      "width": 1200
+    },
+    "Other/steyr-l9a2-magazine-catch": {
+      "height": 800,
+      "width": 1200
+    },
+    "Other/steyr-l9a2-magazine-catch-2": {
+      "height": 681,
+      "width": 1200
+    },
+    "photo/dgmplxtjcfop3h3rqfde": {
+      "height": 1600,
+      "width": 1067
+    },
+    "photo/f3tvk0qdsmyn27csyrcz": {
+      "height": 1600,
+      "width": 1067
+    },
+    "photo/fgmdozvwtbgaoiwsyvj5": {
+      "height": 800,
+      "width": 1200
+    },
+    "photo/gsaqtputtzpvqyy7m4ah": {
+      "height": 1600,
+      "width": 1067
+    },
+    "photo/kwzr5gisf8alwujrmtvk": {
+      "height": 1600,
+      "width": 1067
+    },
+    "photo/pjpmvyqgcxkc0osemlgu": {
+      "height": 1600,
+      "width": 1067
+    },
+    "photo/rn3v75kva4fvutgiverd": {
+      "height": 1600,
+      "width": 1067
+    },
+    "photo/x5iwlahjmxk0ssfkytzd": {
+      "height": 1600,
+      "width": 1067
+    },
+    "Review/a3tjpiggplwqfj2zkli7": {
+      "height": 1080,
+      "width": 1080
+    },
+    "Review/arwycxy0hxmxvmmgatvo": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/asivceejezuk6p7yfial": {
+      "height": 1080,
+      "width": 1080
+    },
+    "Review/b5v47mkiyv4ynmdfxigs": {
+      "height": 1600,
+      "width": 1067
+    },
+    "Review/bvvg3mbeiffpkbrtfevq": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/co8gjcfksioporsde8gn": {
+      "height": 720,
+      "width": 1080
+    },
+    "Review/cqprepnhmbwstvuahzx1": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/d1ndt8dyar8bqwgmmmrn": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/dkc5sovdvggzxl9ygpnj": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/dmnoddsmlrrcttktr2tu": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/dqlqzyuiua8txysir7qs": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/drnso5godcwa49ffxbj2": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/dv7drxdczkwkbuoysyqq": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/dzbpvwlarfxp47wxafm5": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/e8bwzemftrfk5tx6bnzc": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/eafxw1zt6kvnattfs4hl": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/edgjqjsfkfte4e2ahjcz": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/efv0z7sdbtgycovylvke": {
+      "height": 720,
+      "width": 1080
+    },
+    "Review/egh1uj8vjtvstub5qsyq": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/emmlgi5w0ifyyjvrgzzn": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/eoktnu6igveupmtu8v94": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/etrx0ociehw0yfybczhd": {
+      "height": 1200,
+      "width": 1200
+    },
+    "Review/exku616zdgrouhc47eg7": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/fztwpyjtmkgxlfqfredv": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/gdticgsolg9rdrzyoyt3": {
+      "height": 1080,
+      "width": 1080
+    },
+    "Review/gebnz8lz3lhqtsknalep": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/h7luy0kseeyxibaekm9e": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/hen2fytsjmyilckr7lx4": {
+      "height": 1600,
+      "width": 1067
+    },
+    "Review/henlslliyptqxbpplj40": {
+      "height": 675,
+      "width": 1200
+    },
+    "Review/hjbjnykcxvuvi11uu4fp": {
+      "height": 720,
+      "width": 1080
+    },
+    "Review/hmtdwwszdzjnkll4gvhi": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/hrleagjr2lwfirgp1lv3": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/hzy9v7gkby8gy50vmulm": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/icaiyypa7ooqfufla7uz": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/ifnedwn3vyg7urycrvmu": {
+      "height": 720,
+      "width": 1080
+    },
+    "Review/ig28tvlizcr7jm7eqfic": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/inx3dmknfxp4nbnlrii0": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/iwzdtqjfphrarixf3t39": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/iygpnfhxeyynlodr0cgv": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/jg1wf6pohwlxrjrxcgqz": {
+      "height": 1080,
+      "width": 1080
+    },
+    "Review/jzsvrdgat4pqpjenugtg": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/k816uxelt9hgbgrcts71": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/knvvjba28n3h8uuytytm": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/kt0jrdpvpdrdyc5rx93i": {
+      "height": 1080,
+      "width": 1080
+    },
+    "Review/l67p0ktxj6clpxjmotvu": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/l9ncwhnmyizqgvteewlz": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/liresxshdfyqpe5iq5ya": {
+      "height": 1600,
+      "width": 1067
+    },
+    "Review/lwsddxyybudnakh967jm": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/lzht5yuvdjwjc3sn0wmy": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/m62ghdadvnjqsopqngwk": {
+      "height": 720,
+      "width": 1080
+    },
+    "Review/mnvbxzmrxybz4p41mpoe": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/mozj3wjte2akvlh0x9wt": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/n3yhjjt86txp2xixdyrt": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/novwzmzaqlouyyxis9ry": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/np5i5obuwwojupukssma": {
+      "height": 1080,
+      "width": 1080
+    },
+    "Review/o3muewicxnbnmh0lq0vg": {
+      "height": 1080,
+      "width": 1080
+    },
+    "Review/o4ie4mfeqhakqfzumr75": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/ofmmr2yyhwtmszmqw2ln": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/oztogpkemper4riaryfw": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/p9qy7f4zipa4yqiywk9x": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/pwddh8qcfpfor70anje6": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/pzxnwqgawycyel7gjrxh": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/r75oizbrisw6boigxluf": {
+      "height": 720,
+      "width": 1080
+    },
+    "Review/rb1ypqwkh2xg996b6d4u": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/rcbzza84tyapqbqxachj": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/roz3218k3xo3s5klcbe6": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/rpvjox3e7z1aww76d3su": {
+      "height": 720,
+      "width": 1080
+    },
+    "Review/sjtxprbeyexk2rz9kgji": {
+      "height": 720,
+      "width": 1080
+    },
+    "Review/steyr-l9a2-omnivore-multifit1": {
+      "height": 900,
+      "width": 1200
+    },
+    "Review/steyr-l9a2-omnivore-multifit2": {
+      "height": 900,
+      "width": 1200
+    },
+    "Review/steyr-l9a2-omnivore-multifit3": {
+      "height": 1600,
+      "width": 1200
+    },
+    "Review/t6qv23myoneq0nkdgibm": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/tcsp4bhkzpfugatmfaid": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/tgohmniwu3whzlziu8nz": {
+      "height": 750,
+      "width": 1200
+    },
+    "Review/tvltrpvgzu30egkqv1xg": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/ugra3pyjyja28iw95yns": {
+      "height": 1080,
+      "width": 1080
+    },
+    "Review/ujcwfiw4xzj1heajwxbb": {
+      "height": 1080,
+      "width": 1080
+    },
+    "Review/uluai7vrovk91xidljxv": {
+      "height": 720,
+      "width": 1080
+    },
+    "Review/uqwkhtsxocdeeax4fvck": {
+      "height": 720,
+      "width": 1080
+    },
+    "Review/uzxjm29swrbvezxdcecl": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/v0pytyiefqf8qgwk08jz": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/v65pkgm4tragw5k4t3bt": {
+      "height": 720,
+      "width": 1080
+    },
+    "Review/vgyvbv4watmzsrhj3znc": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/wabeetvp5w6nsrkv9ypg": {
+      "height": 1080,
+      "width": 1080
+    },
+    "Review/wgjosbt2t3qzbsnbfhqm": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/wodf8axhovky4xfiwcbj": {
+      "height": 1600,
+      "width": 1067
+    },
+    "Review/xbw3cyrx9nhdlqgbrho1": {
+      "width": 1200,
+      "height": 306
+    },
+    "Review/xg0geuoropmxuiwo9fum": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/xiw2im83xwwm9x6wsjnp": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/xxs9ldzuoihxf7ztddtz": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/znbk5fkayxvgiyxftspl": {
+      "height": 800,
+      "width": 1200
+    },
+    "Review/zsfux5wfe2s0kzsjcoat": {
+      "height": 1600,
+      "width": 1067
+    },
+    "Review/zzkj1hsspycyigfrc3y3": {
+      "height": 800,
+      "width": 1200
+    },
+    "Stocks/bathIronWorks-DDG_109_ewqncf": {
+      "height": 507,
+      "width": 760
+    },
+    "Stocks/dma200VsBuyAndHold": {
+      "height": 499,
+      "width": 956
+    },
+    "Stocks/docu-cashflow": {
+      "width": 815,
+      "height": 417
+    },
+    "Stocks/docu-customer": {
+      "height": 612,
+      "width": 1200
+    },
+    "Stocks/docu-eps": {
+      "width": 815,
+      "height": 417
+    },
+    "Stocks/docu-nrr": {
+      "height": 687,
+      "width": 1200
+    },
+    "Stocks/docu-old-routine": {
+      "height": 658,
+      "width": 1200
+    },
+    "Stocks/docu-pricing": {
+      "height": 701,
+      "width": 985
+    },
+    "Stocks/docu-revenue": {
+      "width": 815,
+      "height": 417
+    },
+    "Stocks/fgen-cf-2020q3": {
+      "width": 828,
+      "height": 380
+    },
+    "Stocks/fgen-eps-2020q3": {
+      "width": 828,
+      "height": 380
+    },
+    "Stocks/fgen-revenue-2020q3": {
+      "width": 828,
+      "height": 380
+    },
+    "Stocks/fibrogen-fg5200-pipeline_lqvhqg": {
+      "width": 1155,
+      "height": 175
+    },
+    "Stocks/fibrogen-roxadustat-pipeline_lkcitx": {
+      "width": 1162,
+      "height": 638
+    },
+    "Stocks/gd-cf_jthefi": {
+      "width": 775,
+      "height": 371
+    },
+    "Stocks/gd-margin_jxr1bj": {
+      "width": 775,
+      "height": 371
+    },
+    "Stocks/gd-revenue_vedk3p": {
+      "width": 775,
+      "height": 371
+    },
+    "Stocks/gd-sections_uxspma": {
+      "width": 775,
+      "height": 371
+    },
+    "Stocks/gulfstream-image_pvtyek": {
+      "height": 428,
+      "width": 760
+    },
+    "Stocks/how-to-check-estimate-yahoofinance": {
+      "height": 894,
+      "width": 918
+    },
+    "Stocks/how-to-check-estimate-zacks": {
+      "height": 723,
+      "width": 1022
+    },
+    "Stocks/idxx-cashflow_jrjhs0": {
+      "width": 775,
+      "height": 371
+    },
+    "Stocks/idxx-eps_sjxma4": {
+      "width": 775,
+      "height": 371
+    },
+    "Stocks/idxx-growth": {
+      "height": 570,
+      "width": 1200
+    },
+    "Stocks/idxx-growth_asajog": {
+      "height": 516,
+      "width": 1200
+    },
+    "Stocks/idxx-petparents": {
+      "height": 637,
+      "width": 1200
+    },
+    "Stocks/idxx-revenue_zimybj": {
+      "width": 775,
+      "height": 371
+    },
+    "Stocks/idxx-segment_mol9vi": {
+      "width": 775,
+      "height": 371
+    },
+    "Stocks/idxx-tam": {
+      "height": 581,
+      "width": 1200
+    },
+    "Stocks/intu-20210430_g2": {
+      "height": 584,
+      "width": 622
+    },
+    "Stocks/intu-cashflow": {
+      "width": 815,
+      "height": 417
+    },
+    "Stocks/intu-eps": {
+      "width": 815,
+      "height": 417
+    },
+    "Stocks/intu-revenue": {
+      "width": 815,
+      "height": 417
+    },
+    "Stocks/lhx-banner-defense_jeodsf": {
+      "height": 667,
+      "width": 1200
+    },
+    "Stocks/lhx-cashflow_yci4bp": {
+      "width": 775,
+      "height": 371
+    },
+    "Stocks/lhx-highlights_nap3pd": {
+      "height": 1100,
+      "width": 876
+    },
+    "Stocks/lhx-margin_liukdy": {
+      "width": 775,
+      "height": 371
+    },
+    "Stocks/lhx-revenue_vvnozq": {
+      "width": 775,
+      "height": 371
+    },
+    "Stocks/lhx-segments_teqjav": {
+      "width": 775,
+      "height": 371
+    },
+    "Stocks/lrcx-cashflow": {
+      "width": 815,
+      "height": 409
+    },
+    "Stocks/lrcx-eps": {
+      "width": 815,
+      "height": 409
+    },
+    "Stocks/lrcx-revenue": {
+      "width": 815,
+      "height": 409
+    },
+    "Stocks/lrcx-revenuerate": {
+      "width": 775,
+      "height": 478
+    },
+    "Stocks/mt-pershare": {
+      "width": 815,
+      "height": 409
+    },
+    "Stocks/mtn-cashflow": {
+      "width": 815,
+      "height": 409
+    },
+    "Stocks/mtn-dividend": {
+      "width": 815,
+      "height": 275
+    },
+    "Stocks/mtn-eps": {
+      "width": 815,
+      "height": 275
+    },
+    "Stocks/mtn-mountain-rate": {
+      "width": 775,
+      "height": 371
+    },
+    "Stocks/mtn-revenue": {
+      "width": 815,
+      "height": 409
+    },
+    "Stocks/mtn-segment-mountain": {
+      "height": 682,
+      "width": 1034
+    },
+    "Stocks/mtn-segmentrate": {
+      "width": 775,
+      "height": 371
+    },
+    "Stocks/odfl-cashflow": {
+      "width": 815,
+      "height": 409
+    },
+    "Stocks/odfl-dividend": {
+      "width": 815,
+      "height": 275
+    },
+    "Stocks/odfl-eps": {
+      "width": 815,
+      "height": 275
+    },
+    "Stocks/odfl-pershare": {
+      "width": 815,
+      "height": 409
+    },
+    "Stocks/odfl-revenue": {
+      "width": 815,
+      "height": 409
+    },
+    "Stocks/pipeline-1536x833_mdofbh": {
+      "height": 651,
+      "width": 1200
+    },
+    "Stocks/sbi-bug-stock-price-20240617": {
+      "height": 284,
+      "width": 303
+    },
+    "Stocks/tmdx-ocslung-data_uru8co": {
+      "height": 937,
+      "width": 1128
+    },
+    "Stocks/tmdx-pon-donors-unutilized_fmgzae": {
+      "width": 283,
+      "height": 360
+    },
+    "Stocks/tmdx-revenue_hcw8m0": {
+      "width": 775,
+      "height": 371
+    },
+    "Tech/aio-pump-position-jayz": {
+      "height": 450,
+      "width": 800
+    },
+    "Tech/alchemy-stars-blue": {
+      "height": 585,
+      "width": 780
+    },
+    "Tech/alchemy-stars-charge": {
+      "height": 585,
+      "width": 780
+    },
+    "Tech/alchemy-stars-rate": {
+      "height": 585,
+      "width": 780
+    },
+    "Tech/alchemy-stars-trade": {
+      "height": 585,
+      "width": 780
+    },
+    "Tech/alchemy-stars-yellow": {
+      "height": 585,
+      "width": 780
+    },
+    "Tech/clannad-system-p1j": {
+      "height": 929,
+      "width": 1200
+    },
+    "Tech/clannad-system-p2j": {
+      "height": 929,
+      "width": 1200
+    },
+    "Tech/Cloudflare-CDN-image": {
+      "width": 503,
+      "height": 183
+    },
+    "Tech/Cloudflare-Gateway": {
+      "width": 499,
+      "height": 372
+    },
+    "Tech/Cloudflare-integrated-global-cloud-platform_vmpdmo": {
+      "height": 448,
+      "width": 800
+    },
+    "Tech/corsair-aio-H150i": {
+      "width": 800,
+      "height": 342
+    },
+    "Tech/d7d39bsbxeq5snqqqhks": {
+      "height": 525,
+      "width": 796
+    },
+    "Tech/displayArm-after_bhjumf": {
+      "height": 570,
+      "width": 760
+    },
+    "Tech/displayArm-before_bbfisw": {
+      "height": 570,
+      "width": 760
+    },
+    "Tech/displayArm-view_w7xf1w": {
+      "height": 900,
+      "width": 1200
+    },
+    "Tech/fastly-developerContorolArea_xcgtyz": {
+      "height": 405,
+      "width": 760
+    },
+    "Tech/fastly-digitalInnovatorsChoose_rgdkdf": {
+      "height": 362,
+      "width": 760
+    },
+    "Tech/g6dzo80nmfupxhmo5gvu": {
+      "height": 544,
+      "width": 940
+    },
+    "Tech/googleWorkspaceDomain": {
+      "height": 541,
+      "width": 944
+    },
+    "Tech/googleWorkspaceDomain2": {
+      "height": 673,
+      "width": 699
+    },
+    "Tech/googleWorkspacePrice": {
+      "height": 378,
+      "width": 1189
+    },
+    "Tech/k2qdfwgoa9rn9tsv32jx": {
+      "height": 175,
+      "width": 827
+    },
+    "Tech/keyboard-custom1": {
+      "height": 675,
+      "width": 1200
+    },
+    "Tech/keyboard-custom10": {
+      "height": 675,
+      "width": 1200
+    },
+    "Tech/keyboard-custom11": {
+      "height": 675,
+      "width": 1200
+    },
+    "Tech/keyboard-custom12": {
+      "height": 800,
+      "width": 1200
+    },
+    "Tech/keyboard-custom2": {
+      "height": 675,
+      "width": 1200
+    },
+    "Tech/keyboard-custom3": {
+      "height": 675,
+      "width": 1200
+    },
+    "Tech/keyboard-custom4": {
+      "height": 675,
+      "width": 1200
+    },
+    "Tech/keyboard-custom5": {
+      "height": 675,
+      "width": 1200
+    },
+    "Tech/keyboard-custom6": {
+      "height": 675,
+      "width": 1200
+    },
+    "Tech/keyboard-custom7": {
+      "height": 675,
+      "width": 1200
+    },
+    "Tech/keyboard-custom8": {
+      "height": 675,
+      "width": 1200
+    },
+    "Tech/keyboard-custom9": {
+      "height": 675,
+      "width": 1200
+    },
+    "Tech/mygear-chair_pyiqke": {
+      "height": 800,
+      "width": 600
+    },
+    "Tech/mygear-desk_gdvoit": {
+      "height": 720,
+      "width": 1080
+    },
+    "Tech/myGear-Kyeboard_iorhjm": {
+      "height": 600,
+      "width": 800
+    },
+    "Tech/myGear-Monitor_xdc5dh": {
+      "height": 675,
+      "width": 1200
+    },
+    "Tech/myGear-Mouse1_w3mimf": {
+      "height": 600,
+      "width": 800
+    },
+    "Tech/myGear-Mouse2_uxckpj": {
+      "height": 600,
+      "width": 800
+    },
+    "Tech/myGear-PC_qiosjg": {
+      "height": 1066,
+      "width": 800
+    },
+    "Tech/ow2-change-language": {
+      "height": 601,
+      "width": 842
+    },
+    "Tech/ryse-sor-pic2": {
+      "height": 503,
+      "width": 1200
+    },
+    "Tech/ryse-sor-pic3": {
+      "height": 503,
+      "width": 1200
+    },
+    "Tech/ryse-sor-pic4": {
+      "height": 503,
+      "width": 1200
+    },
+    "Tech/screentime-iphone7plus20201210_iejjfw": {
+      "height": 628,
+      "width": 760
+    },
+    "Tech/stable-diffusion-unet": {
+      "width": 720,
+      "height": 353
+    },
+    "Tech/super-merger-run1": {
+      "height": 482,
+      "width": 1104
+    },
+    "Tech/super-merger-run2": {
+      "height": 1909,
+      "width": 1200
+    },
+    "Tech/super-merger-view1": {
+      "height": 594,
+      "width": 1117
+    },
+    "Tech/switch-cover-photo1": {
+      "height": 600,
+      "width": 800
+    },
+    "Tech/switch-cover-photo2": {
+      "height": 600,
+      "width": 800
+    },
+    "Tech/switch-cover-photo3": {
+      "height": 533,
+      "width": 800
+    },
+    "Tech/toa-result": {
+      "height": 502,
+      "width": 1200
+    },
+    "Tech/toa-ueu1": {
+      "height": 569,
+      "width": 874
+    },
+    "Tech/toa-ueu2": {
+      "height": 569,
+      "width": 874
+    },
+    "Tech/vercel-cloudflare-comp_igu0zb": {
+      "height": 896,
+      "width": 887
+    },
+    "Tech/yobyppbsqoa8kglznh3g": {
+      "height": 119,
+      "width": 1200
+    }
+  }
+}

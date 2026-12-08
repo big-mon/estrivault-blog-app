@@ -6,6 +6,8 @@ import { buildUrl, buildSrcSet, type BuildUrlOptions } from '@estrivault/cloudin
 export interface ImageTransformOptions {
   /** Cloudinaryクラウド名（必須） */
   cloudinaryCloudName: string;
+  /** 配信寸法ストア（public ID → width/height）。width/height 属性の付与に使う */
+  imageDimensions?: import('../../types').ImageDimensionsStore;
 }
 
 /**
@@ -68,7 +70,7 @@ function isExternalBodyImageUrl(src: string): boolean {
  * 画像パスをCloudinary CDN URLに変換するrehypeプラグイン
  */
 export const rehypeImageTransform: Plugin<[ImageTransformOptions?], Root, Root> = (options) => {
-  const { cloudinaryCloudName } = options || {};
+  const { cloudinaryCloudName, imageDimensions } = options || {};
 
   if (!cloudinaryCloudName?.trim()) {
     throw new Error('cloudinaryCloudName is required for rehypeImageTransform');
@@ -105,6 +107,16 @@ export const rehypeImageTransform: Plugin<[ImageTransformOptions?], Root, Root> 
 
       const publicId = getBodyImagePublicId(src);
       const buildOptions: BuildUrlOptions = { w: 1200, mode, quality: 'auto' };
+
+      // 配信寸法が分かっている画像には width/height を付け、読み込み前に
+      // ブラウザがアスペクト比を確保できるようにする（CLS対策）。
+      // 著者が明示した寸法がある場合はそちらを優先する。
+      const dimensions = imageDimensions?.entries?.[publicId];
+      if (dimensions && !node.properties.width && !node.properties.height) {
+        node.properties.width = dimensions.width;
+        node.properties.height = dimensions.height;
+      }
+
       node.properties.src = resolvedSrc;
       node.properties.srcset = buildSrcSet(normalizedCloudinaryCloudName, publicId, buildOptions);
       node.properties.decoding = 'async';

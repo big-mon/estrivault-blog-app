@@ -64,6 +64,7 @@ export function createPipeline(
       // 画像変換
       .use(rehypeImageTransform, {
         cloudinaryCloudName: cloudinaryCloudName || '',
+        imageDimensions: options.imageDimensions,
       })
 
       // リンク変換
