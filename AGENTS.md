@@ -18,7 +18,9 @@ semantics.
   generated fixtures.
 - `content/ogp-metadata.json`: generated/cache-like metadata maintained by the OGP refresh command
   and scheduled workflow; it is not authored article text.
-- `scripts/`: pnpm usage enforcement and OGP metadata refresh.
+- `content/image-dimensions.json`: generated store of delivered body-image sizes maintained by
+  the `images:refresh` command; it is not authored article text.
+- `scripts/`: pnpm usage enforcement, OGP metadata refresh, and image dimensions refresh.
 - `apps/astro-blog/scripts/generate-redirects.mjs`: authoritative generator for the ignored
   `apps/astro-blog/public/_redirects` file.
 - `worker/`: Cloudflare Worker entry (`index.mjs`) for Accept-based Markdown negotiation and

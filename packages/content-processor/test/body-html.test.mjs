@@ -36,6 +36,41 @@ test('the first transformed image drops a raw loading attribute', async () => {
   assert.match(images[1], /\bloading="lazy"/);
 });
 
+test('stored dimensions become width and height attributes on transformed images', async () => {
+  const withStore = await processMarkdown(
+    '---\ntitle: T\n---\n\n![alt](./photo.png)\n\n![alt](./unknown.png)\n',
+    {
+      ...options,
+      imageDimensions: {
+        version: 1,
+        entries: { photo: { width: 1200, height: 630 } },
+      },
+    },
+    't',
+  );
+  const images = [...withStore.html.matchAll(/<img\b[^>]*>/g)].map((match) => match[0]);
+
+  assert.equal(images.length, 2);
+  assert.match(images[0], /\bwidth="1200"/);
+  assert.match(images[0], /\bheight="630"/);
+  assert.equal(images[1].includes('width='), false);
+  assert.equal(images[1].includes('height='), false);
+
+  const explicit = await processMarkdown(
+    '---\ntitle: T\n---\n\n<img src="./photo.png" alt="a" width="10" height="20">\n',
+    {
+      ...options,
+      imageDimensions: {
+        version: 1,
+        entries: { photo: { width: 1200, height: 630 } },
+      },
+    },
+    't',
+  );
+  assert.match(explicit.html, /\bwidth="10"/);
+  assert.match(explicit.html, /\bheight="20"/);
+});
+
 test('emoji-only headings keep an empty slug and stay out of the toc', async () => {
   const result = await processMarkdown(
     '---\ntitle: T\n---\n\n## 🚀\n\n## 🚀\n\n## same\n\n## same\n',

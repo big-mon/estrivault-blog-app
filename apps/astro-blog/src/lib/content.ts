@@ -4,6 +4,7 @@ import {
   parseFrontmatter,
   normalizeForTagFilter,
   processMarkdown,
+  type ImageDimensionsStore,
   type OgpMetadataStore,
   type OgpMode,
   type PostHTML,
@@ -54,6 +55,27 @@ function getOgpMetadataStore(): OgpMetadataStore {
   }
 }
 
+function getImageDimensionsStore(): ImageDimensionsStore {
+  const modules = import.meta.glob('@content/image-dimensions.json', {
+    query: '?raw',
+    import: 'default',
+    eager: true,
+  }) as Record<string, string>;
+
+  const dimensionsContent = Object.values(modules)[0];
+  if (!dimensionsContent) {
+    return { version: 1, entries: {} };
+  }
+
+  try {
+    return JSON.parse(dimensionsContent) as ImageDimensionsStore;
+  } catch (error) {
+    throw new Error(`Failed to parse image dimensions store: ${getErrorMessage(error)}`, {
+      cause: error,
+    });
+  }
+}
+
 function getOgpMode(): OgpMode {
   const mode = import.meta.env.OGP_MODE;
   if (mode === 'fetch' || mode === 'cache-only' || mode === 'disabled') {
@@ -69,6 +91,7 @@ const defaultProcessorOptions: ProcessorOptions = {
     mode: getOgpMode(),
     metadataStore: getOgpMetadataStore(),
   },
+  imageDimensions: getImageDimensionsStore(),
 };
 
 interface ContentSource<TMeta extends { slug: string }> {

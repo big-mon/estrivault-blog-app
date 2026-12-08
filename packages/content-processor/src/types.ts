@@ -29,9 +29,25 @@ export interface OgpOptions {
   metadataStore?: OgpMetadataStore;
 }
 
+export interface ImageDimensionsEntry {
+  width: number;
+  height: number;
+}
+
+/**
+ * Delivered pixel sizes of Cloudinary body images, keyed by public ID.
+ * Maintained by scripts/refresh-image-dimensions.mjs; used to emit
+ * width/height attributes so browsers can reserve the aspect ratio (CLS).
+ */
+export interface ImageDimensionsStore {
+  version?: number;
+  entries?: Record<string, ImageDimensionsEntry>;
+}
+
 export interface ProcessorOptions {
   cloudinaryCloudName?: string;
   ogp?: OgpOptions;
+  imageDimensions?: ImageDimensionsStore;
 }
 
 /** 投稿のメタ情報 */
