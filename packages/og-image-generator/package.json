@@ -24,7 +24,7 @@
   "dependencies": {
     "@resvg/resvg-js": "^2.6.2",
     "react": "^19.3.0",
-    "satori": "^0.33.4"
+    "satori": "^0.33.5"
   },
   "devDependencies": {
     "@types/node": "^26.5.1",
