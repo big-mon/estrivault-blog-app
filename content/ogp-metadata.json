@@ -38,8 +38,8 @@
       "siteName": "data.sec.gov",
       "description": "Visit data.sec.gov",
       "fetchedAt": "2026-06-23T06:55:07.115Z",
-      "expiresAt": "2026-12-21T07:52:29.632Z",
-      "lastAttemptAt": "2026-12-14T07:52:29.632Z",
+      "expiresAt": "2027-01-03T22:16:45.141Z",
+      "lastAttemptAt": "2026-12-27T22:16:45.141Z",
       "lastError": "404 Not Found",
       "source": "fallback",
       "status": "fallback"
@@ -50,8 +50,8 @@
       "siteName": "data.sec.gov",
       "description": "Visit data.sec.gov",
       "fetchedAt": "2026-06-23T06:55:07.120Z",
-      "expiresAt": "2026-12-21T07:52:29.739Z",
-      "lastAttemptAt": "2026-12-14T07:52:29.739Z",
+      "expiresAt": "2027-01-03T22:16:45.082Z",
+      "lastAttemptAt": "2026-12-27T22:16:45.082Z",
       "lastError": "404 Not Found",
       "source": "fallback",
       "status": "fallback"
@@ -62,8 +62,8 @@
       "siteName": "data.sec.gov",
       "description": "Visit data.sec.gov",
       "fetchedAt": "2026-06-23T06:55:17.271Z",
-      "expiresAt": "2026-12-21T07:52:37.145Z",
-      "lastAttemptAt": "2026-12-14T07:52:37.145Z",
+      "expiresAt": "2027-01-03T22:16:53.395Z",
+      "lastAttemptAt": "2026-12-27T22:16:53.395Z",
       "lastError": "403 Forbidden",
       "source": "fallback",
       "status": "fallback"
@@ -74,8 +74,8 @@
       "siteName": "data.sec.gov",
       "description": "Visit data.sec.gov",
       "fetchedAt": "2026-06-23T06:55:07.368Z",
-      "expiresAt": "2026-12-21T07:52:30.231Z",
-      "lastAttemptAt": "2026-12-14T07:52:30.231Z",
+      "expiresAt": "2027-01-03T22:16:45.234Z",
+      "lastAttemptAt": "2026-12-27T22:16:45.234Z",
       "lastError": "404 Not Found",
       "source": "fallback",
       "status": "fallback"
@@ -157,8 +157,8 @@
       "siteName": "huggingface.co",
       "description": "Visit huggingface.co",
       "fetchedAt": "2026-06-23T06:55:08.449Z",
-      "expiresAt": "2026-12-21T07:52:31.611Z",
-      "lastAttemptAt": "2026-12-14T07:52:31.611Z",
+      "expiresAt": "2027-01-03T22:16:45.246Z",
+      "lastAttemptAt": "2026-12-27T22:16:45.246Z",
       "lastError": "401 Unauthorized",
       "source": "fallback",
       "status": "fallback"
@@ -365,12 +365,11 @@
       "url": "https://www.semijapanwfd.org/know-industry/manufacturing_process/",
       "siteName": "半導体業界研究サイト「SEMI FREAKS」",
       "type": "article",
-      "fetchedAt": "2026-10-25T20:50:43.309Z",
-      "expiresAt": "2026-12-21T07:54:06.383Z",
-      "lastAttemptAt": "2026-12-14T07:54:06.383Z",
+      "fetchedAt": "2026-12-27T22:16:46.802Z",
+      "expiresAt": "2027-01-26T22:16:46.802Z",
+      "lastAttemptAt": "2026-12-27T22:16:46.802Z",
       "source": "fetch",
-      "status": "fallback",
-      "lastError": "This operation was aborted"
+      "status": "ok"
     },
     "https://www.sofi.com/": {
       "title": "Sofi",
@@ -378,8 +377,8 @@
       "siteName": "sofi.com",
       "description": "Visit sofi.com",
       "fetchedAt": "2026-06-23T06:01:49.512Z",
-      "expiresAt": "2026-12-21T07:52:47.030Z",
-      "lastAttemptAt": "2026-12-14T07:52:47.030Z",
+      "expiresAt": "2027-01-03T22:16:51.420Z",
+      "lastAttemptAt": "2026-12-27T22:16:51.420Z",
       "lastError": "403 Forbidden",
       "source": "fallback",
       "status": "fallback"
